@@ -1,0 +1,6 @@
+timestamp,path,action
+2026-11-03T08:06:00+04:00,/var/www/admin/notes.txt,modified
+2026-11-03T14:10:23+04:00,/var/www/uploads/shell.php,created
+2026-11-03T14:15:51+04:00,/tmp/tool.sh,created
+2026-11-03T14:21:00+04:00,/var/backups/,deleted
+2026-11-03T16:45:00+04:00,/var/www/admin/notes.txt,modified

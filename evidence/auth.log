@@ -1,0 +1,8 @@
+Nov  3 08:02:11 web01 sshd[901]: Accepted password for admin from 10.0.0.5 port 51002 ssh2
+Nov  3 09:15:44 web01 sshd[944]: Accepted password for admin from 10.0.0.5 port 51110 ssh2
+Nov  3 14:03:01 web01 sshd[1501]: Failed password for root from 203.0.113.66 port 44101 ssh2
+Nov  3 14:03:04 web01 sshd[1502]: Failed password for root from 203.0.113.66 port 44102 ssh2
+Nov  3 14:03:08 web01 sshd[1503]: Failed password for root from 203.0.113.66 port 44103 ssh2
+Nov  3 14:03:12 web01 sshd[1504]: Failed password for admin from 203.0.113.66 port 44110 ssh2
+Nov  3 14:03:20 web01 sshd[1510]: Accepted password for admin from 203.0.113.66 port 44120 ssh2
+Nov  3 16:40:02 web01 sshd[1777]: Accepted password for admin from 10.0.0.5 port 51330 ssh2
